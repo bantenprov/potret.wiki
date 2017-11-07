@@ -1,1 +1,5 @@
 [//]: # (embedd cover image disini)
+## ABSTRAK
+Sistem informasi saat ini semakin berkembang pesat membuat semua pekerjaan dikehidupan ini banyak yang sudah beralih dibantu oleh teknologi informasi. Teknologi yang dapat membantu lebih mudah, cepat, aman dan efektif jelas sangat saja membantu siapa saja yang memanfaatkannya. Termasuk didalamnya untuk membantu setiap orang dalam melakukan pengaduan.
+
+Akan tetapi proses pengaduan saat ini belum mempunyai wadah yang dapat menampung pengaduan masyarakat dan belum teroganisirnya pengaduan masyarakat kedinas-dinas terkait. Sistem yang sudah dibuat saat ini adalah sebuah sistem yang mewadahi atau dapat menjadi suatu alat informasi bagi masyarakat dalam menyampaikan informasi keluhan atau pengaduan yang dialami oleh masyarakat kepada dinas-dinas terkait agar proses perbaikan nya cepat dan terorganisir karena memanfaatkan sistem berbasis web dengan bantuan internet.
