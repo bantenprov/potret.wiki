@@ -1,1 +1,5 @@
 [//]: # (Remark markdown)
+## 1. PENDAHULUAN
+Melihat semakin majunya perkembangan teknologi sekarang ini, dibutuhkan suatu sistem informasi yang bisa memudahkan serta meningkatkan efisiensi kinerja dalam berbagai hal. Hasil dari sistem informasi yang baik adalah sistem informasi yang memudahkan dan berguna bagi instansi yang menggunakan. Sistem kerja yang tertata sesuai struktur yang ada adalah hal yang bisa meningkatkan kinerja dari suatu instansi.
+
+Seiring dengan berkembangnya tekhnologi informasi dengan pesat dan banyaknya kebutuhan dalam sistem informasi, dimana banyak instansi yang ingin menggunakan teknologi yang ada secara optimal sesuai kebutuhan demi mencapai hasil kerja yang baik bagi instansi tersebut. Dengan melihat masih kurangnya wadah / tempat bagi masyarakat untuk pengaduan kepada Pemprov dalam hal infrastruktur, fasilitas umum, pendidikan dan pengaduan lainnya. Pemprov Banten berperan memberikan pelayanan kepada masyarakat dalam urusan pemerintahan, kemasyarakatan, ekonomi, budaya, pendidikan, sarana dan prasarana.
