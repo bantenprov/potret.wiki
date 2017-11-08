@@ -7,7 +7,7 @@
 
 **Daftar Isi**
 
-**1. Pendahuluan**
+**1. [Pendahuluan](https://github.com/bantenprov/potret/wiki/05-Pendahuluan)**
 
 **2. Metode Penelitian**
 
