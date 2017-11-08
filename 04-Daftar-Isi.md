@@ -19,7 +19,7 @@
 
 2.4 Perancangan Aplikasi
 
-**3. Hasil dan Pembahasan**
+**3. [Hasil dan Pembahasan](https://github.com/bantenprov/potret/wiki/07-Hasil-Dan-Pembahasan)**
 
 3.1 Kebutuhan *Software* dan *Hardware*
 
