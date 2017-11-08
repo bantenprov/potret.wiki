@@ -3,7 +3,7 @@
 
 **Halaman Judul**
 
-**Abstrak**
+**[Abstrak](https://github.com/bantenprov/potret/wiki/03-Abstrak)**
 
 **Daftar Isi**
 
