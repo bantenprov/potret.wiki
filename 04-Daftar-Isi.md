@@ -9,7 +9,7 @@
 
 **1. [Pendahuluan](https://github.com/bantenprov/potret/wiki/05-Pendahuluan)**
 
-**2. Metode Penelitian**
+**2. [Metode Penelitian](https://github.com/bantenprov/potret/wiki/06-Metode-Penelitian)**
 
 2.1 Metode yang Digunakan
 
